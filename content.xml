@@ -1,0 +1,952 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>cedec</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260427110004RURDN2</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260427110004IP27DK</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Documento sin título</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>cedec</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1777296011132</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moh85mr1-3hqyfnszz</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moh85mr1-3hqyfnszz</odePageId>
+      <odeBlockId>block-1777039909835-0m1sx4v7d</odeBlockId>
+      <blockName>Bienvenida</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moh85mr1-3hqyfnszz</odePageId>
+          <odeBlockId>block-1777039909835-0m1sx4v7d</odeBlockId>
+          <odeIdeviceId>idevice-1777039909833-b6wbn75wq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div style="width: 100%;">
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="PRESENTACIÓN PIZARRA ANIMADA" frameborder="0" src="https://view.genially.com/618d3d34ed5c880dc84fd378" type="text/html" allowscriptaccess="always" allowfullscreen="allowfullscreen" scrolling="yes" allownetworking="all" data-mce-fragment="1"></iframe></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777039909833-b6wbn75wq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div style=\"width: 100%;\">\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><iframe width=\"1200\" height=\"675\" style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%;\" title=\"PRESENTACIÓN PIZARRA ANIMADA\" frameborder=\"0\" src=\"https://view.genially.com/618d3d34ed5c880dc84fd378\" type=\"text/html\" allowscriptaccess=\"always\" allowfullscreen=\"allowfullscreen\" scrolling=\"yes\" allownetworking=\"all\" data-mce-fragment=\"1\"></iframe></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moh85mr4-glay3f3mb</odePageId>
+  <odeParentPageId>page-moh85mr1-3hqyfnszz</odeParentPageId>
+  <pageName>El Enigma del Foco</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Enigma del Foco</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El Enigma del Foco</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moh85mr4-glay3f3mb</odePageId>
+      <odeBlockId>block-1776878529781-2m2i1qv5d</odeBlockId>
+      <blockName>¿Dónde colocar el receptor? El secreto de la convergencia.</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moh85mr4-glay3f3mb</odePageId>
+          <odeBlockId>block-1776878529781-2m2i1qv5d</odeBlockId>
+          <odeIdeviceId>idevice-1776878529780-0ishe2mku</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Imagina que eres un ingeniero de la NASA o un diseñador de tecnologías sostenibles. Tienes un plato metálico en forma de parábola. Tu misión es capturar señales que vienen desde miles de kilómetros en el espacio o rayos solares para cocinar alimentos.</p>
+<p>Sabes que las señales 'rebotan' en el plato, pero hay un problema: si colocas el receptor (el LNB de la antena o la olla) solo un centímetro fuera del lugar correcto, la señal será nula o el agua nunca hervirá.</p>
+<p>El enigma: ¿Existe un único punto mágico donde toda la energía del universo que choca contra el plato se concentra? ¿Cómo podemos calcular ese punto exacto usando solo la ecuación de la curva \(f(x) = ax^2 + bx + c\)?</p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;"><br /></div>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/cocina solar y antena.png" width="1131" height="366" alt="" /></p>
+<p><iframe width="560" height="315" src="https://www.youtube.com/embed/bNKs0hZP9Vs?si=L1bWdlfWjrIOmFLK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe></p>
+<p>Mueve el deslizador. ¿Qué relación notas entre la apertura de la parábola y la altura del punto donde se concentran los rayos?</p>
+<div class="exe-fx exe-accordion">
+<h2>¿Qué pasaría si?</h2>
+<p>Mueve el deslizador de \(a\) en tu GeoGebra. Si la parábola se vuelve más plana (el valor de \(a\) es muy pequeño), ¿el receptor debería alejarse o acercarse al plato? Escribe tu predicción y luego haz clic aquí para ver la respuesta matemática</p>
+<h2>Comprueba tu respuesta</h2>
+<p>Al disminuir \(a\), el foco se aleja del vértice. Esto se debe a que la distancia focal \(p =\frac{1}{4a} \). Si el denominador (\(4a\)) es muy pequeño, el resultado de la división es muy grande.</p>
+</div>
+<p><iframe width="1692px" height="860px" style="border: 0px;" scrolling="no" title="Función Cuadrática f(x)¡" src="https://www.geogebra.org/material/iframe/id/hgpb5cbk/width/1692/height/860/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false"> </iframe></p>
+<p><br /></p>
+<p><br /></p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/3xphamk28qn1yibp" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776878529780-0ishe2mku","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Imagina que eres un ingeniero de la NASA o un diseñador de tecnologías sostenibles. Tienes un plato metálico en forma de parábola. Tu misión es capturar señales que vienen desde miles de kilómetros en el espacio o rayos solares para cocinar alimentos.</p>\n<p>Sabes que las señales 'rebotan' en el plato, pero hay un problema: si colocas el receptor (el LNB de la antena o la olla) solo un centímetro fuera del lugar correcto, la señal será nula o el agua nunca hervirá.</p>\n<p>El enigma: ¿Existe un único punto mágico donde toda la energía del universo que choca contra el plato se concentra? ¿Cómo podemos calcular ese punto exacto usando solo la ecuación de la curva \\(f(x) = ax^2 + bx + c\\)?</p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\"><br /></div>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/cocina solar y antena.png\" width=\"1131\" height=\"366\" alt=\"\" /></p>\n<p><iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/bNKs0hZP9Vs?si=L1bWdlfWjrIOmFLK\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p>Mueve el deslizador. ¿Qué relación notas entre la apertura de la parábola y la altura del punto donde se concentran los rayos?</p>\n<div class=\"exe-fx exe-accordion\">\n<h2>¿Qué pasaría si?</h2>\n<p>Mueve el deslizador de \\(a\\) en tu GeoGebra. Si la parábola se vuelve más plana (el valor de \\(a\\) es muy pequeño), ¿el receptor debería alejarse o acercarse al plato? Escribe tu predicción y luego haz clic aquí para ver la respuesta matemática</p>\n<h2>Comprueba tu respuesta</h2>\n<p>Al disminuir \\(a\\), el foco se aleja del vértice. Esto se debe a que la distancia focal \\(p =\\frac{1}{4a} \\). Si el denominador (\\(4a\\)) es muy pequeño, el resultado de la división es muy grande.</p>\n</div>\n<p><iframe width=\"1692px\" height=\"860px\" style=\"border: 0px;\" scrolling=\"no\" title=\"Función Cuadrática f(x)¡\" src=\"https://www.geogebra.org/material/iframe/id/hgpb5cbk/width/1692/height/860/border/888888/sfsb/true/smb/false/stb/false/stbh/false/ai/false/asb/false/sri/false/rc/false/ld/false/sdz/false/ctl/false\"> </iframe></p>\n<p><br /></p>\n<p><br /></p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/3xphamk28qn1yibp\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moh85mr4-e3hgswv5y</odePageId>
+  <odeParentPageId>page-moh85mr1-3hqyfnszz</odeParentPageId>
+  <pageName>Seccion 1: Descubramos el Lugar Geométrico</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seccion 1: Descubramos el Lugar Geométrico</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seccion 1: Descubramos el Lugar Geométrico</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Seccion 1: Descubramos el Lugar Geométrico</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moh85mr4-e3hgswv5y</odePageId>
+      <odeBlockId>block-1776954158191-bsf29rb7c</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moh85mr4-e3hgswv5y</odePageId>
+          <odeBlockId>block-1776954158191-bsf29rb7c</odeBlockId>
+          <odeIdeviceId>idevice-1776954158189-k85di55a4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>La Parábola como Lugar Geométrico</strong><br />Una parábola no es solo el rastro de un proyectil; es el conjunto de todos los puntos \(P(x, y)\) en un plano que están a la misma distancia de un punto fijo (el Foco) y de una recta fija (la Directriz).</p>
+<p>Esta propiedad es la que permite que, en una antena, la señal que "rebota" llegue siempre al mismo tiempo y con la misma intensidad al receptor. En la siguiente imagen interactiva, explorá los diferentes conceptos y luego con la gráfica mové el punto del foco y contestá en el Padlet</p>
+<div style="width: 100%;">
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe width="1200" height="675" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" title="Genially sin título" frameborder="0" src="https://view.genially.com/69ea3b189d675cb1f68c8726" type="text/html" allowscriptaccess="always" allowfullscreen="allowfullscreen" scrolling="yes" allownetworking="all" data-mce-fragment="1"></iframe></div>
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><iframe width="500" height="500" style="border: 1px solid #ccc;" src="https://www.desmos.com/calculator/2n9vcheclm?embed" frameborder="0"></iframe></div>
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><br /></div>
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;">
+<p><strong>Desafío de Geometría Dinámica:</strong></p>
+<p>Basándote en la definición: \(d(P, F)\) = \(d(P, L)\) (distancia al Foco es igual a la distancia a la Directriz).</p>
+<p>Si "estiramos" la parábola para que sea muy ancha, ¿qué crees que está pasando con la distancia entre el foco y la directriz?<br /></p>
+<p>Registra en el muro de abajo tu nombre y conclusión, además ayúdanos con esta pregunta: En una cocina solar, ¿Cómo se puede diseñar la parábola para que sea más eficiente y caliente más rápido?</p>
+</div>
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;">
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/3xphamk28qn1yibp" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>
+<div style="position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;"><br /></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776954158189-k85di55a4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>La Parábola como Lugar Geométrico</strong><br />Una parábola no es solo el rastro de un proyectil; es el conjunto de todos los puntos \\(P(x, y)\\) en un plano que están a la misma distancia de un punto fijo (el Foco) y de una recta fija (la Directriz).</p>\n<p>Esta propiedad es la que permite que, en una antena, la señal que \"rebota\" llegue siempre al mismo tiempo y con la misma intensidad al receptor. En la siguiente imagen interactiva, explorá los diferentes conceptos y luego con la gráfica mové el punto del foco y contestá en el Padlet</p>\n<div style=\"width: 100%;\">\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><iframe width=\"1200\" height=\"675\" style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%;\" title=\"Genially sin título\" frameborder=\"0\" src=\"https://view.genially.com/69ea3b189d675cb1f68c8726\" type=\"text/html\" allowscriptaccess=\"always\" allowfullscreen=\"allowfullscreen\" scrolling=\"yes\" allownetworking=\"all\" data-mce-fragment=\"1\"></iframe></div>\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><iframe width=\"500\" height=\"500\" style=\"border: 1px solid #ccc;\" src=\"https://www.desmos.com/calculator/2n9vcheclm?embed\" frameborder=\"0\"></iframe></div>\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><br /></div>\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\">\n<p><strong>Desafío de Geometría Dinámica:</strong></p>\n<p>Basándote en la definición: \\(d(P, F)\\) = \\(d(P, L)\\) (distancia al Foco es igual a la distancia a la Directriz).</p>\n<p>Si \"estiramos\" la parábola para que sea muy ancha, ¿qué crees que está pasando con la distancia entre el foco y la directriz?<br /></p>\n<p>Registra en el muro de abajo tu nombre y conclusión, además ayúdanos con esta pregunta: En una cocina solar, ¿Cómo se puede diseñar la parábola para que sea más eficiente y caliente más rápido?</p>\n</div>\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\">\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/3xphamk28qn1yibp\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>\n</div>\n<div style=\"position: relative; padding-bottom: 56.25%; padding-top: 0; height: 0;\"><br /></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moh85mr5-zwvj7x8oj</odePageId>
+  <odeParentPageId>page-moh85mr1-3hqyfnszz</odeParentPageId>
+  <pageName>Sección 2: Del Álgebra al Punto Focal</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 2: Del Álgebra al Punto Focal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 2: Del Álgebra al Punto Focal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moh85mr5-zwvj7x8oj</odePageId>
+      <odeBlockId>block-1777059071911-ypwdfkcui</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moh85mr5-zwvj7x8oj</odePageId>
+          <odeBlockId>block-1777059071911-ypwdfkcui</odeBlockId>
+          <odeIdeviceId>idevice-1777059071909-nrecfg3mg</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. El Reto Algebraico</strong></p>
+<p><br />En el laboratorio de Desmos, manipulaste hilos y puntos. Ahora, vamos a traducir eso al lenguaje universal de las matemáticas.</p>
+<p>Supongamos que nuestra antena tiene el vértice en el origen \((0,0)\).</p>
+<p>Cualquier punto de la antena es \(P(x, y)\).<br />El foco está en \(F(0, p)\).<br />La directriz es la recta \(y = -p\).</p>
+<p><br /><strong>Tu misión:</strong> Partiendo de la igualdad de distancias, llega a la ecuación de la parábola.</p>
+<p><strong>Instrucciones para tu cuaderno de ingeniería:</strong></p>
+<p>No te daremos la respuesta, te daremos las pistas para que tú la descubras. Para hallar la ecuación de tu antena, realiza estos 3 pasos:</p>
+<p><strong>1. Planteá la igualdad:</strong> Usa la fórmula de distancia para decir que la distancia de un punto \((x,y)\) al Foco \((0,p)\) es igual a su distancia a la directriz \((y + p)\).</p>
+<p><strong>2. Eliminá el obstáculo:</strong> Tienes una raíz cuadrada. ¿Qué operación matemática la anula? Aplícala en ambos lados.<br /></p>
+<p><strong>3. Limpiá la ecuación: </strong>Desarrolla los productos notables y elimina los términos que "estorben" en ambos lados de la balanza.</p>
+<p><strong>Reto Final: </strong>Tras realizar tu desarrollo algebraico, deberías haber llegado a una expresión donde \(x^2 = 4py\). Contesta las siguientes preguntas en Padlet, en la seccion 2.</p>
+<p>1. Si despejas la \(y\), ¿cuál es la expresión final?<br />2. Si comparamos tu resultado con la función \(y = ax^2\), ¿qué relación matemática encontraste entre la letra 'a' (que viste en clase) y la letra 'p' (la distancia al receptor de la NASA)? Explica por qué si el plato es más profundo (a mayor), el receptor debe estar más cerca (p menor)."</p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/3xphamk28qn1yibp" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777059071909-nrecfg3mg","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. El Reto Algebraico</strong></p>\n<p><br />En el laboratorio de Desmos, manipulaste hilos y puntos. Ahora, vamos a traducir eso al lenguaje universal de las matemáticas.</p>\n<p>Supongamos que nuestra antena tiene el vértice en el origen \\((0,0)\\).</p>\n<p>Cualquier punto de la antena es \\(P(x, y)\\).<br />El foco está en \\(F(0, p)\\).<br />La directriz es la recta \\(y = -p\\).</p>\n<p><br /><strong>Tu misión:</strong> Partiendo de la igualdad de distancias, llega a la ecuación de la parábola.</p>\n<p><strong>Instrucciones para tu cuaderno de ingeniería:</strong></p>\n<p>No te daremos la respuesta, te daremos las pistas para que tú la descubras. Para hallar la ecuación de tu antena, realiza estos 3 pasos:</p>\n<p><strong>1. Planteá la igualdad:</strong> Usa la fórmula de distancia para decir que la distancia de un punto \\((x,y)\\) al Foco \\((0,p)\\) es igual a su distancia a la directriz \\((y + p)\\).</p>\n<p><strong>2. Eliminá el obstáculo:</strong> Tienes una raíz cuadrada. ¿Qué operación matemática la anula? Aplícala en ambos lados.<br /></p>\n<p><strong>3. Limpiá la ecuación: </strong>Desarrolla los productos notables y elimina los términos que \"estorben\" en ambos lados de la balanza.</p>\n<p><strong>Reto Final: </strong>Tras realizar tu desarrollo algebraico, deberías haber llegado a una expresión donde \\(x^2 = 4py\\). Contesta las siguientes preguntas en Padlet, en la seccion 2.</p>\n<p>1. Si despejas la \\(y\\), ¿cuál es la expresión final?<br />2. Si comparamos tu resultado con la función \\(y = ax^2\\), ¿qué relación matemática encontraste entre la letra 'a' (que viste en clase) y la letra 'p' (la distancia al receptor de la NASA)? Explica por qué si el plato es más profundo (a mayor), el receptor debe estar más cerca (p menor).\"</p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/3xphamk28qn1yibp\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moh85mr5-xhu55a0fd</odePageId>
+  <odeParentPageId>page-moh85mr1-3hqyfnszz</odeParentPageId>
+  <pageName>Sección 3: La Física de la Reflexión</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 3: La Física de la Reflexión</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 3: La Física de la Reflexión</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moh85mr5-xhu55a0fd</odePageId>
+      <odeBlockId>block-1777037717755-oagdwkhgg</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moh85mr5-xhu55a0fd</odePageId>
+          <odeBlockId>block-1777037717755-oagdwkhgg</odeBlockId>
+          <odeIdeviceId>idevice-1777037717752-kzcrc4wm7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. La Ley de Reflexión</strong></p>
+<p><br />Cualquier onda (luz, radio, sonido) que choca contra una superficie sigue una regla simple: el ángulo de incidencia es igual al ángulo de reflexión.</p>
+<p>En una superficie plana, los rayos paralelos rebotan y siguen siendo paralelos. Pero en una parábola, debido a su curvatura única, ocurre algo asombroso: todos los rayos que entran paralelos </p>
+<p><iframe width="300" height="150" src="https://www.youtube.com/embed/CSRo9GrIu4E?si=8psSNVgBblcuny51" allowfullscreen="allowfullscreen"></iframe></p>
+<p><strong>2. Sincronía Perfecta: El secreto de la Fase</strong></p>
+<p><br />¿Por qué la señal es tan fuerte en el foco? No es solo porque los rayos lleguen allí, sino porque llegan al mismo tiempo.</p>
+<p>Gracias a la definición de lugar geométrico que demostramos en la Sección 1 (\(d_1 = d_2\)), la distancia total que recorre cada rayo desde el espacio hasta el foco es exactamente la misma, sin importar en qué parte del plato choque. Esto hace que las ondas lleguen "en fase", sumando sus energías en lugar de cancelarse.</p>
+<p><img src="{{context_path}}/content/resources/Cóncavo.png" width="575" height="342" alt="" /></p>
+<p><br /></p>
+<p><strong>Actividad de cierre: Análisis de Ingeniería.</strong></p>
+<p>Imagina que diseñás una cocina solar, pero por un error de fabricación, el plato no es una parábola perfecta, sino que tiene una forma más circular (esférica). Basándote en lo que aprendiste sobre el "punto mágico" y la reflexión, ¿qué pasaría con la temperatura en el centro? ¿Seguiría siendo un único punto de calor o la energía se dispersaría? Para responder usa el siguiente Padlet en la sección 3. Justificá tu respuesta</p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/3xphamk28qn1yibp" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777037717752-kzcrc4wm7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. La Ley de Reflexión</strong></p>\n<p><br />Cualquier onda (luz, radio, sonido) que choca contra una superficie sigue una regla simple: el ángulo de incidencia es igual al ángulo de reflexión.</p>\n<p>En una superficie plana, los rayos paralelos rebotan y siguen siendo paralelos. Pero en una parábola, debido a su curvatura única, ocurre algo asombroso: todos los rayos que entran paralelos </p>\n<p><iframe width=\"300\" height=\"150\" src=\"https://www.youtube.com/embed/CSRo9GrIu4E?si=8psSNVgBblcuny51\" allowfullscreen=\"allowfullscreen\"></iframe></p>\n<p><strong>2. Sincronía Perfecta: El secreto de la Fase</strong></p>\n<p><br />¿Por qué la señal es tan fuerte en el foco? No es solo porque los rayos lleguen allí, sino porque llegan al mismo tiempo.</p>\n<p>Gracias a la definición de lugar geométrico que demostramos en la Sección 1 (\\(d_1 = d_2\\)), la distancia total que recorre cada rayo desde el espacio hasta el foco es exactamente la misma, sin importar en qué parte del plato choque. Esto hace que las ondas lleguen \"en fase\", sumando sus energías en lugar de cancelarse.</p>\n<p><img src=\"{{context_path}}/content/resources/Cóncavo.png\" width=\"575\" height=\"342\" alt=\"\" /></p>\n<p><br /></p>\n<p><strong>Actividad de cierre: Análisis de Ingeniería.</strong></p>\n<p>Imagina que diseñás una cocina solar, pero por un error de fabricación, el plato no es una parábola perfecta, sino que tiene una forma más circular (esférica). Basándote en lo que aprendiste sobre el \"punto mágico\" y la reflexión, ¿qué pasaría con la temperatura en el centro? ¿Seguiría siendo un único punto de calor o la energía se dispersaría? Para responder usa el siguiente Padlet en la sección 3. Justificá tu respuesta</p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/3xphamk28qn1yibp\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moh85mr6-8l6u4271w</odePageId>
+  <odeParentPageId>page-moh85mr1-3hqyfnszz</odeParentPageId>
+  <pageName>Seccion 4 Ingeniería en Acción</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seccion 4 Ingeniería en Acción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seccion 4 Ingeniería en Acción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moh85mr6-8l6u4271w</odePageId>
+      <odeBlockId>block-1777040447823-3nbaed8l9</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moh85mr6-8l6u4271w</odePageId>
+          <odeBlockId>block-1777040447823-3nbaed8l9</odeBlockId>
+          <odeIdeviceId>idevice-1777040447821-ex71kqnoe</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. El Escenario: Misión "Ojo de Titán"</strong><br />La agencia espacial necesita construir un radiotelescopio en una zona remota para captar señales de una luna de Saturno. Como ingeniero a cargo, debes presentar los parámetros técnicos del plato parabólico.</p>
+<p>Especificaciones requeridas:</p>
+<p>El plato debe tener un diámetro total de 10 metros.<br />Debido a la estructura del receptor, este debe quedar ubicado exactamente a 2.5 metros de altura sobre el vértice del plato.</p>
+<p><strong>Instrucciones:</strong></p>
+<p>Identifica el valor de la distancia focal (\(p\)) según las especificaciones.<br />Utiliza la fórmula que demostramos en la Sección 2: \(p = \frac{1}{4a}\).<br />Despeja el valor de \(a\) y escribe la ecuación de la forma \(y = ax^2\).</p>
+<p>Te presento de nuevo el simulador de la sección 1. En ella, introduce tu valor de \(a\) calculado en el simulador. Si tu ecuación es correcta, el punto del foco debería coincidir exactamente con la posición del receptor a \(2.5 metros\). ¿Qué sucede si el plato fuera más profundo? ¿Cómo afectaría eso a la estructura de la antena? Contesté estas preguntas en el Padlet que se encuentra después de la gráfica, en la sección 4.</p>
+<p><iframe width="500" height="500" style="border: 1px solid #ccc;" src="https://www.desmos.com/calculator/2n9vcheclm?embed" frameborder="0"></iframe></p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/3xphamk28qn1yibp" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777040447821-ex71kqnoe","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. El Escenario: Misión \"Ojo de Titán\"</strong><br />La agencia espacial necesita construir un radiotelescopio en una zona remota para captar señales de una luna de Saturno. Como ingeniero a cargo, debes presentar los parámetros técnicos del plato parabólico.</p>\n<p>Especificaciones requeridas:</p>\n<p>El plato debe tener un diámetro total de 10 metros.<br />Debido a la estructura del receptor, este debe quedar ubicado exactamente a 2.5 metros de altura sobre el vértice del plato.</p>\n<p><strong>Instrucciones:</strong></p>\n<p>Identifica el valor de la distancia focal (\\(p\\)) según las especificaciones.<br />Utiliza la fórmula que demostramos en la Sección 2: \\(p = \\frac{1}{4a}\\).<br />Despeja el valor de \\(a\\) y escribe la ecuación de la forma \\(y = ax^2\\).</p>\n<p>Te presento de nuevo el simulador de la sección 1. En ella, introduce tu valor de \\(a\\) calculado en el simulador. Si tu ecuación es correcta, el punto del foco debería coincidir exactamente con la posición del receptor a \\(2.5 metros\\). ¿Qué sucede si el plato fuera más profundo? ¿Cómo afectaría eso a la estructura de la antena? Contesté estas preguntas en el Padlet que se encuentra después de la gráfica, en la sección 4.</p>\n<p><iframe width=\"500\" height=\"500\" style=\"border: 1px solid #ccc;\" src=\"https://www.desmos.com/calculator/2n9vcheclm?embed\" frameborder=\"0\"></iframe></p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/3xphamk28qn1yibp\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moh85mr7-33pznuyjm</odePageId>
+  <odeParentPageId>page-moh85mr1-3hqyfnszz</odeParentPageId>
+  <pageName>Sección 5: Laboratorio Virtual</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 5: Laboratorio Virtual</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 5: Laboratorio Virtual</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moh85mr7-33pznuyjm</odePageId>
+      <odeBlockId>block-1777061045101-vphwyeui4</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moh85mr7-33pznuyjm</odePageId>
+          <odeBlockId>block-1777061045101-vphwyeui4</odeBlockId>
+          <odeIdeviceId>idevice-1777061045100-9lwc0z4um</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. Ópticas Adaptativas: El espejo que "respira"</strong></p>
+<p><br />En los telescopios más avanzados del mundo, como el ELT (Extremely Large Telescope), una parábola rígida no es suficiente. La atmósfera de la Tierra distorsiona la luz.</p>
+<p>Para corregirlo, se usan espejos segmentados con actuadores que cambian la forma de la parábola mil veces por segundo.</p>
+<p><img src="{{context_path}}/content/resources/ELT4k-4-comp-Open.jpg" width="545" height="363" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong>El reto: ¿Cómo calcularías el foco si la curva cambia constantemente para perseguir una estrella?</strong></p>
+<p><strong>2. El Telescopio James Webb (JWST)</strong></p>
+<p>A diferencia de las antenas de una sola pieza, el James Webb usa un panal de hexágonos. Juntos, forman una superficie parabólica de \(6.5\) metros.</p>
+<p>Curiosidad técnica: El despliegue de estos espejos en el espacio requirió una precisión de micras, donde el álgebra que acabas de resolver (\(y = \frac{1}{4p}x^2\)) fue la ley absoluta para que cada fotón llegara al sensor infrarrojo.</p>
+<p><img src="{{context_path}}/content/resources/people.jpg" width="465" height="309" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p><strong>Tu Legado como Ingeniero/a:</strong></p>
+<p>Investiga y elige una de estas tres tecnologías emergentes que utilizan las propiedades de la parábola:</p>
+<table border="1" style="width: 100.047%;">
+<tbody>
+<tr>
+<td style="width: 45.2374%;"><strong>1. Velas Solares: </strong>Propulsión espacial usando la presión de la luz.</td>
+<td style="width: 54.7472%;"><img src="{{context_path}}/content/resources/NanoSail-D_in_orbit_(artist_depiction).jpg" width="205" height="135" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></td>
+</tr>
+<tr>
+<td style="width: 45.2374%;"><strong>2. LIDAR en vehículos autónomos:</strong> Cómo los espejos parabólicos ayudan a un Tesla a "ver".</td>
+<td style="width: 54.7472%;"><img src="{{context_path}}/content/resources/1366_2000.jpg" width="232" height="143" alt="" style="display: block; margin-left: auto; margin-right: auto;" /><br /></td>
+</tr>
+<tr>
+<td style="width: 45.2374%;"><strong>3. Concentradores Fotovoltaicos (CPV):</strong> El futuro de la energía solar eficiente.</td>
+<td style="width: 54.7472%;"><img src="{{context_path}}/content/resources/Nick4.jpg" width="258" height="121" alt="" style="display: block; margin-left: auto; margin-right: auto;" /></td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><strong>Tarea: </strong>Escribe un breve ensayo o crea una infografía  (puedes adjuntar el enlace en Padlet) donde expliques cómo cambiaría nuestro mundo si la constante \(a\) de estas parábolas fuera mal calculada por los ingenieros.<strong></strong></p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/3xphamk28qn1yibp" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777061045100-9lwc0z4um","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. Ópticas Adaptativas: El espejo que \"respira\"</strong></p>\n<p><br />En los telescopios más avanzados del mundo, como el ELT (Extremely Large Telescope), una parábola rígida no es suficiente. La atmósfera de la Tierra distorsiona la luz.</p>\n<p>Para corregirlo, se usan espejos segmentados con actuadores que cambian la forma de la parábola mil veces por segundo.</p>\n<p><img src=\"{{context_path}}/content/resources/ELT4k-4-comp-Open.jpg\" width=\"545\" height=\"363\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong>El reto: ¿Cómo calcularías el foco si la curva cambia constantemente para perseguir una estrella?</strong></p>\n<p><strong>2. El Telescopio James Webb (JWST)</strong></p>\n<p>A diferencia de las antenas de una sola pieza, el James Webb usa un panal de hexágonos. Juntos, forman una superficie parabólica de \\(6.5\\) metros.</p>\n<p>Curiosidad técnica: El despliegue de estos espejos en el espacio requirió una precisión de micras, donde el álgebra que acabas de resolver (\\(y = \\frac{1}{4p}x^2\\)) fue la ley absoluta para que cada fotón llegara al sensor infrarrojo.</p>\n<p><img src=\"{{context_path}}/content/resources/people.jpg\" width=\"465\" height=\"309\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p><strong>Tu Legado como Ingeniero/a:</strong></p>\n<p>Investiga y elige una de estas tres tecnologías emergentes que utilizan las propiedades de la parábola:</p>\n<table border=\"1\" style=\"width: 100.047%;\">\n<tbody>\n<tr>\n<td style=\"width: 45.2374%;\"><strong>1. Velas Solares: </strong>Propulsión espacial usando la presión de la luz.</td>\n<td style=\"width: 54.7472%;\"><img src=\"{{context_path}}/content/resources/NanoSail-D_in_orbit_(artist_depiction).jpg\" width=\"205\" height=\"135\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n</tr>\n<tr>\n<td style=\"width: 45.2374%;\"><strong>2. LIDAR en vehículos autónomos:</strong> Cómo los espejos parabólicos ayudan a un Tesla a \"ver\".</td>\n<td style=\"width: 54.7472%;\"><img src=\"{{context_path}}/content/resources/1366_2000.jpg\" width=\"232\" height=\"143\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /><br /></td>\n</tr>\n<tr>\n<td style=\"width: 45.2374%;\"><strong>3. Concentradores Fotovoltaicos (CPV):</strong> El futuro de la energía solar eficiente.</td>\n<td style=\"width: 54.7472%;\"><img src=\"{{context_path}}/content/resources/Nick4.jpg\" width=\"258\" height=\"121\" alt=\"\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><strong>Tarea: </strong>Escribe un breve ensayo o crea una infografía  (puedes adjuntar el enlace en Padlet) donde expliques cómo cambiaría nuestro mundo si la constante \\(a\\) de estas parábolas fuera mal calculada por los ingenieros.<strong></strong></p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/3xphamk28qn1yibp\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moh85mr7-wv9zg1ed8</odePageId>
+  <odeParentPageId>page-moh85mr1-3hqyfnszz</odeParentPageId>
+  <pageName>Sección 6: Desafío de Extensión</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 6: Desafío de Extensión</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sección 6: Desafío de Extensión</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moh85mr7-wv9zg1ed8</odePageId>
+      <odeBlockId>block-1777306741190-of5fcrsvn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moh85mr7-wv9zg1ed8</odePageId>
+          <odeBlockId>block-1777306741190-of5fcrsvn</odeBlockId>
+          <odeIdeviceId>idevice-1777306741187-p5k6b382x</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¡Es hora de poner a prueba tus conocimientos en nuestra Misión Final! Contestá las siguientes preguntas para salvar la misión.</p>
+<div style="width: 100%; display: flex; justify-content: center; margin: 20px 0;"><iframe width="95vw" height="1200" style="width: 95vw; height: 1200px; border: 3px solid #333; border-radius: 20px; box-shadow: 0px 10px 30px rgba(0,0,0,0.3);" src="https://wayground.com/join?gc=39044193" allowfullscreen="allowfullscreen" data-mce-fragment="1">
+    </iframe></div>
+<p><br /></p>
+<p>Has demostrado dominio sobre las Secciones Cónicas aplicadas a la tecnología aeroespacial. Has pasado de ser un usuario de tecnología a entender las leyes matemáticas que la hacen posible. El universo es lenguaje matemático, y hoy has aprendido a leer una de sus frases más importantes. Contanos en el Padlet, en la sección 6 qué te ha parecido la actividad y en qué podemos mejorar. </p>
+<div class="padlet-embed" style="border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;">
+<p style="padding: 0; margin: 0;"><iframe width="100" height="608" style="width: 100%; height: 608px; display: block; padding: 0; margin: 0;" src="https://padlet.com/embed/3xphamk28qn1yibp" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" data-mce-fragment="1"></iframe></p>
+<div style="display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;"><a href="https://padlet.com?ref=embed" style="display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;" target="_blank" rel="noopener"><span aria-hidden="" style="color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;">Made with</span><img src="https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png" height="12" style="padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;" alt="Hecho con Padlet" /></a></div>
+</div>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777306741187-p5k6b382x","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¡Es hora de poner a prueba tus conocimientos en nuestra Misión Final! Contestá las siguientes preguntas para salvar la misión.</p>\n<div style=\"width: 100%; display: flex; justify-content: center; margin: 20px 0;\"><iframe width=\"95vw\" height=\"1200\" style=\"width: 95vw; height: 1200px; border: 3px solid #333; border-radius: 20px; box-shadow: 0px 10px 30px rgba(0,0,0,0.3);\" src=\"https://wayground.com/join?gc=39044193\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\">\n    </iframe></div>\n<p><br /></p>\n<p>Has demostrado dominio sobre las Secciones Cónicas aplicadas a la tecnología aeroespacial. Has pasado de ser un usuario de tecnología a entender las leyes matemáticas que la hacen posible. El universo es lenguaje matemático, y hoy has aprendido a leer una de sus frases más importantes. Contanos en el Padlet, en la sección 6 qué te ha parecido la actividad y en qué podemos mejorar. </p>\n<div class=\"padlet-embed\" style=\"border: 1px solid rgba(0,0,0,0.1); border-radius: 2px; box-sizing: border-box; overflow: hidden; position: relative; width: 100%; background: #F4F4F4;\">\n<p style=\"padding: 0; margin: 0;\"><iframe width=\"100\" height=\"608\" style=\"width: 100%; height: 608px; display: block; padding: 0; margin: 0;\" src=\"https://padlet.com/embed/3xphamk28qn1yibp\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" data-mce-fragment=\"1\"></iframe></p>\n<div style=\"display: flex; align-items: center; justify-content: end; margin: 0; padding: 8px 8px 8px 0;\"><a href=\"https://padlet.com?ref=embed\" style=\"display: flex; align-items: center; gap: 5px; flex-grow: 0; margin: 0; border: none; padding: 0; text-decoration: none;\" target=\"_blank\" rel=\"noopener\"><span aria-hidden=\"\" style=\"color: #9e9e9e; font-size: 10px; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif; line-height: 1;\">Made with</span><img src=\"https://padlet.net/emails/padlet_email_logo_2026_text-dark-200.png\" height=\"12\" style=\"padding: 0; margin: 0; background: 0 0; border: none; box-shadow: none; display: block;\" alt=\"Hecho con Padlet\" /></a></div>\n</div>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
